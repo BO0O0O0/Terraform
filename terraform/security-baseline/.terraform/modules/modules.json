@@ -1,1 +1,0 @@
-{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"cloudtrail","Source":"../modules/cloudtrail","Dir":"../modules/cloudtrail"},{"Key":"config","Source":"../modules/config","Dir":"../modules/config"},{"Key":"guardduty","Source":"../modules/guardduty","Dir":"../modules/guardduty"},{"Key":"security_hub","Source":"../modules/security-hub","Dir":"../modules/security-hub"}]}
